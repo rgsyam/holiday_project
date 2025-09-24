@@ -1,0 +1,100 @@
+/* Custom CSS for a Premium Look */
+
+:root {
+  --primary-color: #1a237e; /* Deep Navy Blue */
+  --secondary-color: #ffc107; /* Warm Gold */
+  --text-color: #444;
+  --bg-light: #f8f9fa;
+  --bg-dark: #eee;
+  --font-family-primary: 'Poppins', sans-serif;
+  --font-family-secondary: 'Merriweather', serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: var(--font-family-primary);
+  color: var(--text-color);
+}
+
+/* Navbar */
+.navbar {
+  background: var(--primary-color) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* General Cards */
+.card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-body h2, .card-body h4 {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.welcome-card-icon {
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+}
+
+/* Specific Holiday Card Styles */
+.holiday-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.holiday-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.holiday-card .card-body {
+  padding: 1.5rem;
+}
+
+.holiday-card h5 {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+
+/* Badge */
+.holiday-badge {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.4em 0.8em;
+  border-radius: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Alerts */
+.alert-info {
+  background-color: #e3f2fd;
+  border-color: #c0deff;
+  color: var(--primary-color);
+  font-weight: 500;
+}

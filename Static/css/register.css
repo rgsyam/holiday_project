@@ -1,0 +1,44 @@
+/* Background gradient */
+.gradient-bg {
+  background: linear-gradient(135deg, #74ABE2 0%, #5563DE 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Glass effect card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Floating icons inside input */
+.input-icon {
+  position: absolute;
+  left: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c63ff;
+  pointer-events: none;
+}
+
+/* Smooth fade animation */
+.animate-fade {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+@keyframes fadeIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Input focus */
+.form-control:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 0.25rem rgba(108,99,255,0.25);
+}
